@@ -1,1 +1,1 @@
-# Casio-FX-92-Special-Coll-ge
+# Casio-FX-92-Special-College
